@@ -35,14 +35,14 @@ Type
 
 `sudo nano /etc/ssh/sshd_config`
 
-and change/create this settings:
-
+and change/create these settings:
+```
 PermitRootLogin no
 
 PasswordAuthentication no
 
 PermitEmptyPasswords no
-
+```
 Press CTRL+X, then Y and ENTER to save the file.
 
 `sudo systemctl restart ssh`
