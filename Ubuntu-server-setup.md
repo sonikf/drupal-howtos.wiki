@@ -31,7 +31,9 @@ add your secure passphrase and then type
 
 you can close this tab now.
 
-`sudo nano /etc/ssh/sshd_config
+Type 
+
+`sudo nano /etc/ssh/sshd_config`
 
 and change/create this settings:
 
@@ -40,6 +42,8 @@ PermitRootLogin no
 PasswordAuthentication no
 
 PermitEmptyPasswords no
+
+Press CTRL+X, then Y and ENTER to save the file.
 
 `sudo systemctl restart ssh`
 
