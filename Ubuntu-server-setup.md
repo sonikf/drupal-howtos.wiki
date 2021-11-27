@@ -11,7 +11,7 @@ In terminal type:
 
 `apt upgrade -y`
 
-`adduser yourusername`
+`adduser your-user-name`
 
 `usermod -aG sudo your-user-name`
 
@@ -19,7 +19,7 @@ In terminal type:
 
 `ufw enable`
 
-`ufw status`
+`ufw status`    ### to check
 
 Open a new tab in your terminal with out closing the other one and type: 
 
